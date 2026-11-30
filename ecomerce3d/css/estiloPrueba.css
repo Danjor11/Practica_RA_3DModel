@@ -1,0 +1,110 @@
+@charset "UTF-8";
+
+body {
+    font-family: 'Segoe Ui';
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #F5F2EB;
+    color: #4A3B32;
+}
+
+header, footer {
+    display: grid;
+    text-align: center;
+    padding: 1rem;
+    background-color: #1e293b;
+    color: #fff;
+}
+
+footer ul {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0;
+}
+
+footer li {
+    font: bold 14px verdana;
+    padding: 10px;
+    display: inline-block;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    background-color: #6689c0;
+}
+
+nav ul {
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    gap: 0px;
+    list-style: none;
+}
+
+nav a {
+    color: black; 
+    text-align: center;
+    padding: 12px;
+    font-size: 18px;
+    line-height: 25px;
+    border-radius: 4px;
+    display: block;
+}
+
+nav a:hover {
+    background-color: #ddd;
+    border: 1px solid gray;
+    color: black;
+}
+
+nav a.active {
+    background-color: dodgerblue;
+    border: 1px solid gray;
+    color: white;
+}
+
+.producto {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    padding: 15px;
+    border-radius: 10px;
+    background-color: white;
+}
+
+
+.producto model-viewer {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.producto h3, .producto p {
+    overflow-wrap: break-word;
+}
+
+@media (max-width: 758px) {
+    .content {
+        grid-template-columns: 1fr;
+        padding: 10px;
+        gap: 15px;
+    }
+
+    .producto {
+        width: 100%;
+    }
+}
